@@ -25,6 +25,6 @@ User Story: Users only need to click on one "play" button to start the game. The
 
 ## Team Member Roles
 
-Qiankai: Network and multi-player coding; game logics coding
-Chi: Game logics coding, Web page and video
-Chengzhe: Game logics coding; graphic and animation 
+* Qiankai: Network and multi-player coding; game logics coding
+* Chi: Game logics coding, Web page and video, loading scene
+* Chengzhe: Game logics coding; graphic and animation.
