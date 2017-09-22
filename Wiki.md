@@ -17,10 +17,15 @@ User Stories: Users can join the game with basic graphics. Players can enjoy the
 ## Add-on features
 
 * Better graphics and animations
+
 User Story: Users can control a better looking character and game environment.
+
 * Anti-cheating: Important game status is controlled only on the server(host), then sync over to local players.
+
 User Story: Players will find it's hard to cheat and there are little cheating in the game.
+
 * Matchmaking and the server: Matchmaking system and a real game server to serve a game instead of one player be the host.
+
 User Story: Users only need to click on one "play" button to start the game. There is no need to host and find a room.
 
 ## Team Member Roles
