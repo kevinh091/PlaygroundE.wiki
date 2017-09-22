@@ -8,12 +8,23 @@ PlaygroudE is a multi-player game that has a combat system and a control system 
 
 ## MVP
 
-//edit here
+A playable multi-player base game on desktop with simple graphics but with functional
+game logics and wide variety of spells. For network, one player will be the host of a game using
+Unity’s built in networking features.
+
+User Stories: Users can join the game with basic graphics. Players can enjoy the logic gameplay in multiplayer.
 
 ## Add-on features
 
-//edit here
+* Better graphics and animations
+User Story: Users can control a better looking character and game environment.
+* Anti-cheating: Important game status is controlled only on the server(host), then sync over to local players.
+User Story: Players will find it's hard to cheat and there are little cheating in the game.
+* Matchmaking and the server: Matchmaking system and a real game server to serve a game instead of one player be the host.
+User Story: Users only need to click on one "play" button to start the game. There is no need to host and find a room.
 
 ## Team Member Roles
 
-//edit here
+Qiankai: Network and multi-player coding; game logics coding
+Chi: Game logics coding, Web page and video
+Chengzhe: Game logics coding; graphic and animation 
